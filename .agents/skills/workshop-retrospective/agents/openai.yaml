@@ -1,0 +1,4 @@
+interface:
+  display_name: "작업-회고"
+policy:
+  allow_implicit_invocation: false
